@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+virtual_environment/
+venv/
+env/
+.vscode/
+uploads/
