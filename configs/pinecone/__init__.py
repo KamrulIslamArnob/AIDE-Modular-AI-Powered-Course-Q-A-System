@@ -1,0 +1,1 @@
+# Pinecone config package 
