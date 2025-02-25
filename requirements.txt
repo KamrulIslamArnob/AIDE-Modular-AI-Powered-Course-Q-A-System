@@ -1,0 +1,13 @@
+fastapi[standard]
+supabase
+dotenv
+langchain
+pinecone
+python-multipart
+pydantic
+sentence-transformers
+langgraph
+langchain-google-genai
+PyMuPDF
+langchain_community
+langchain-pinecone
